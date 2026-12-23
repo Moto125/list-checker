@@ -1,6 +1,6 @@
 [package]
-name = "review-checker"
-version = "0.9.1"
+name = "list-checker"
+version = "1.0.1"
 description = "A Tauri App"
 authors = ["you"]
 edition = "2021"
